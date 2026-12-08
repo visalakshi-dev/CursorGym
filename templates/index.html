@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VoltForge Athletics — Brooklyn Strength & Performance</title>
+  <meta name="description" content="VoltForge Athletics is a Brooklyn strength house for barbell training, boxing conditioning, and coached performance. Tour the floor and claim a membership walkthrough.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="nav" data-nav>
+    <div class="nav-inner">
+      <a class="brand" href="#top" aria-label="VoltForge Athletics home">
+        <span class="brand-mark">VF</span>
+        VoltForge
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Open menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#programs">Programs</a></li>
+        <li><a href="#schedule">Schedule</a></li>
+        <li><a href="#trainers">Trainers</a></li>
+        <li><a href="#membership">Membership</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#join">Join</a></li>
+      </ul>
+      <a class="nav-cta" href="#join">Start training</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-bg media">
+        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=2000&q=80" alt="Wide view of a dark commercial gym with rows of treadmills facing a city-lit window wall">
+      </div>
+      <div class="hero-grid">
+        <div>
+          <p class="kicker">Brooklyn performance house</p>
+          <h1>Forge power.<br><span>Own the voltage.</span></h1>
+          <p class="lede">VoltForge Athletics is a coached strength floor for people who want heavy iron, honest programming, and a room that actually gets louder when you hit a PR.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#join">Book a walkthrough</a>
+            <a class="btn btn-ghost" href="#schedule">See today’s classes</a>
+          </div>
+          <div class="hero-meta">
+            <div><strong>412 Harbor Steel</strong>Red Hook, Brooklyn</div>
+            <div><strong>05:30 — 22:00</strong>Seven days, coached floor</div>
+            <div><strong>18 stations</strong>Barbell, turf, bags</div>
+          </div>
+        </div>
+        <div class="hero-canvas-wrap">
+          <canvas id="hero-canvas" aria-hidden="true"></canvas>
+          <div class="orbit-chip">
+            <strong>Live iron orbit</strong>
+            <div class="lede" style="margin:6px 0 0;font-size:0.85rem;">Move your pointer — the VoltForge core tracks you.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="parallax-strip" aria-hidden="true">
+      <div class="marquee">
+        <span>STRENGTH <b>VOLTFORGE</b> BOXING <b>VOLTFORGE</b> OLYMPIC LIFT <b>VOLTFORGE</b> HIIT <b>VOLTFORGE</b> MOBILITY <b>VOLTFORGE</b></span>
+        <span>STRENGTH <b>VOLTFORGE</b> BOXING <b>VOLTFORGE</b> OLYMPIC LIFT <b>VOLTFORGE</b> HIIT <b>VOLTFORGE</b> MOBILITY <b>VOLTFORGE</b></span>
+      </div>
+    </div>
+
+    <section class="section" id="about">
+      <div class="wrap">
+        <div class="stats reveal">
+          <article class="stat"><b><span data-count="2400">2400</span>+</b>Members coached since 2018</article>
+          <article class="stat"><b><span data-count="14">14</span></b>Weekly coached class formats</article>
+          <article class="stat"><b><span data-count="6">6</span></b>Specialist coaches on the floor</article>
+          <article class="stat"><b><span data-count="97">97</span>%</b>Members who renew after 90 days</article>
+        </div>
+
+        <div class="about-grid" style="margin-top:88px">
+          <div class="about-copy reveal">
+            <p class="kicker">About the house</p>
+            <h2>A gym built like a foundry, programmed like a lab.</h2>
+            <p>VoltForge started as a late-night barbell club in a Red Hook warehouse. We kept the steel, the high ceilings, and the no-nonsense coaching — then added turf, bags, and a class engine that does not waste a minute.</p>
+            <p>Every membership includes coached open floor, programming that actually progresses, and a team that knows your name before they know your max. We train for life outside the gym: carrying kids, surviving seasons, and showing up stronger than last month.</p>
+          </div>
+          <div class="about-visual media reveal">
+            <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1400&q=80" alt="Athlete performing a barbell deadlift on a dark gym platform with chalked hands">
+            <div class="about-badge">Est. 2018<br>Red Hook</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="programs" style="padding-top:40px">
+      <div class="wrap">
+        <div class="section-head spread reveal">
+          <div>
+            <p class="kicker">Programs</p>
+            <h2>Pick your current.</h2>
+          </div>
+          <p class="lede">Five training tracks share one floor. Drop into classes or run a coached template — the voltage is the same.</p>
+        </div>
+        <div class="program-grid">
+          <article class="program-card wide media reveal">
+            <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=1400&q=80" alt="Sunlit commercial gym interior with weight machines, dumbbell racks, and turf flooring">
+            <div class="program-copy">
+              <h3>Forge Strength</h3>
+              <p>Squat, hinge, press, pull. Wave loading and accessory blocks written by Maya so your numbers move without wrecking your joints.</p>
+            </div>
+          </article>
+          <article class="program-card media reveal">
+            <img src="https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?auto=format&fit=crop&w=1000&q=80" alt="Athlete slamming battle ropes in a gym with high intensity lighting">
+            <div class="program-copy">
+              <h3>Voltage HIIT</h3>
+              <p>Bike, rower, floor. Short rest. Honest scoring.</p>
+            </div>
+          </article>
+          <article class="program-card media reveal">
+            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=1000&q=80" alt="Group of people performing floor-based fitness drills in a bright studio">
+            <div class="program-copy">
+              <h3>Team Metcon</h3>
+              <p>Partner work, loud speakers, zero lurking on phones.</p>
+            </div>
+          </article>
+          <article class="program-card media reveal">
+            <img src="https://images.unsplash.com/photo-1554284126-aa88f22d8b74?auto=format&fit=crop&w=1000&q=80" alt="Close-up of a loaded barbell and weight plates on a gym floor">
+            <div class="program-copy">
+              <h3>Olympic Lift Lab</h3>
+              <p>Positions, pulls, and bar-speed work with Jonah.</p>
+            </div>
+          </article>
+          <article class="program-card media reveal">
+            <img src="https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&fit=crop&w=1000&q=80" alt="Runner in mid-stride during an outdoor athletic training session">
+            <div class="program-copy">
+              <h3>Speed Mechanics</h3>
+              <p>Acceleration, jumps, and resisted sprints on the turf.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="schedule">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="kicker">Class schedule</p>
+          <h2>Live from the floor board.</h2>
+          <p class="lede">This timetable is loaded from the VoltForge database every time the site launches — days, coaches, and remaining spots included.</p>
+        </div>
+        <div class="day-tabs reveal" role="tablist" aria-label="Filter classes by day">
+          <button class="day-tab is-on" type="button" data-day="all">All week</button>
+          {% for day in days %}
+          <button class="day-tab" type="button" data-day="{{ day }}">{{ day[:3] }}</button>
+          {% endfor %}
+        </div>
+        <div class="reveal" style="overflow-x:auto">
+          <table class="class-table">
+            <thead>
+              <tr>
+                <th>Class</th>
+                <th>Day</th>
+                <th>Time</th>
+                <th>Coach</th>
+                <th>Level</th>
+                <th>Spots</th>
+              </tr>
+            </thead>
+            <tbody>
+              {% for item in classes %}
+              <tr class="class-row" data-day="{{ item.day }}">
+                <td>
+                  <strong>{{ item.name }}</strong>
+                  <div class="lede" style="font-size:0.85rem;margin-top:4px">{{ item.description }}</div>
+                </td>
+                <td>{{ item.day }}</td>
+                <td>{{ item.time }}</td>
+                <td>{{ item.trainer }}</td>
+                <td><span class="pill">{{ item.intensity }}</span></td>
+                <td>{{ item.spots }}</td>
+              </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="trainers">
+      <div class="wrap">
+        <div class="section-head spread reveal">
+          <div>
+            <p class="kicker">Coaches</p>
+            <h2>People who still lift with you.</h2>
+          </div>
+          <p class="lede">Trainer profiles are stored in SQLite and rendered live. These are the six coaches you will actually see on the floor this week.</p>
+        </div>
+        <div class="trainer-grid">
+          {% for coach in trainers %}
+          <article class="trainer-card" data-tilt>
+            <div class="media">
+              <img src="{{ coach.image_url }}" alt="{{ coach.image_alt }}">
+            </div>
+            <div class="trainer-body">
+              <div class="role">{{ coach.role }} · {{ coach.years }} yrs</div>
+              <h3>{{ coach.name }}</h3>
+              <p>{{ coach.bio }}</p>
+              <p><strong style="color:#f3f3f1">{{ coach.focus }}</strong></p>
+            </div>
+          </article>
+          {% endfor %}
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="membership">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="kicker">Membership</p>
+          <h2>Choose your charge.</h2>
+        </div>
+        <div class="price-grid">
+          <article class="price-card" data-tilt>
+            <p class="kicker">Spark</p>
+            <div class="amount">$39 <span>/ month</span></div>
+            <p class="lede">For self-starters who still want a serious room.</p>
+            <ul>
+              <li>Open floor 5:30–22:00</li>
+              <li>Foundations class twice a week</li>
+              <li>App programming, no 1:1</li>
+              <li>Guest pass once a month</li>
+            </ul>
+            <a class="btn btn-ghost" href="#join">Ask about Spark</a>
+          </article>
+          <article class="price-card featured" data-tilt>
+            <p class="kicker">Voltage · most chosen</p>
+            <div class="amount">$79 <span>/ month</span></div>
+            <p class="lede">Unlimited classes plus coach eyes on your lifts.</p>
+            <ul>
+              <li>Unlimited group classes</li>
+              <li>Monthly movement screen</li>
+              <li>Locker + recovery suite</li>
+              <li>Priority booking 48 hours out</li>
+            </ul>
+            <a class="btn" href="#join">Claim Voltage</a>
+          </article>
+          <article class="price-card" data-tilt>
+            <p class="kicker">Foundry</p>
+            <div class="amount">$149 <span>/ month</span></div>
+            <p class="lede">Private programming for athletes and rebuilds.</p>
+            <ul>
+              <li>Weekly 1:1 with a lead coach</li>
+              <li>Custom block periodization</li>
+              <li>InBody scans each cycle</li>
+              <li>Off-hours turf access</li>
+            </ul>
+            <a class="btn btn-ghost" href="#join">Talk Foundry</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="gallery">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="kicker">Gallery</p>
+          <h2>The room, unfiltered.</h2>
+        </div>
+        <div class="gallery-grid">
+          <div class="media reveal"><img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?auto=format&fit=crop&w=1400&q=80" alt="Rows of cardio machines and cable stations inside a large gym"></div>
+          <div class="media reveal"><img src="https://images.unsplash.com/photo-1593079831268-3381b0db4a77?auto=format&fit=crop&w=900&q=80" alt="Empty gym floor with squat racks and rubber matting under overhead lights"></div>
+          <div class="media reveal"><img src="https://images.unsplash.com/photo-1534258936925-c58bed479fcb?auto=format&fit=crop&w=900&q=80" alt="Person performing a cable row in a densely equipped weights gym"></div>
+          <div class="media reveal"><img src="https://images.unsplash.com/photo-1590487988256-9ed24133863e?auto=format&fit=crop&w=900&q=80" alt="Athlete doing a dumbbell floor press on a gym mat"></div>
+          <div class="media reveal"><img src="https://images.unsplash.com/photo-1549476464-37392f717541?auto=format&fit=crop&w=900&q=80" alt="Shirtless athlete completing a dumbbell training set in a gym"></div>
+          <div class="media reveal"><img src="https://images.unsplash.com/photo-1507398941214-572c25f4b1dc?auto=format&fit=crop&w=1400&q=80" alt="Woman wrapping her hands before a gym training session"></div>
+          <div class="media reveal"><img src="https://images.unsplash.com/photo-1551632436-cbf8dd35adfa?auto=format&fit=crop&w=900&q=80" alt="Gym-goer drinking water beside a squat rack after a heavy set"></div>
+          <div class="media reveal"><img src="https://images.unsplash.com/photo-1576678927484-cc907957088c?auto=format&fit=crop&w=900&q=80" alt="Close view of a Smith machine and plates in a modern gym"></div>
+          <div class="media reveal"><img src="https://images.unsplash.com/photo-1558611848-73f7eb4001a1?auto=format&fit=crop&w=900&q=80" alt="Pair of yellow dumbbells resting on a gym bench"></div>
+          <div class="media reveal"><img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=900&q=80" alt="Two athletes lifting barbells side by side in a weights room"></div>
+          <div class="media reveal"><img src="https://images.unsplash.com/photo-1519505907962-0a6cb0167c73?auto=format&fit=crop&w=900&q=80" alt="Nighttime city gym interior with neon light washing across equipment"></div>
+          <div class="media reveal"><img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e?auto=format&fit=crop&w=900&q=80" alt="Athlete performing a kettlebell swing in an industrial training space"></div>
+          <div class="media reveal"><img src="https://images.unsplash.com/photo-1517963879433-6ad2b056d712?auto=format&fit=crop&w=900&q=80" alt="Kettlebells lined up on a gym floor ready for a conditioning class"></div>
+          <div class="media reveal"><img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=900&q=80" alt="Woman performing a dumbbell lunge in a gym studio"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="stories">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="kicker">Testimonials</p>
+          <h2>Proof, not slogans.</h2>
+        </div>
+        <div class="quote-grid">
+          <article class="quote reveal">
+            <div class="stars" aria-label="5 stars">★★★★★</div>
+            <p>“I came in for aesthetics and left with a 315 deadlift and a coach who still texts me if I skip Thursday. VoltForge feels like a team, not a turnstile.”</p>
+            <footer><strong>Renee Okonkwo</strong> · Voltage member · 14 months</footer>
+          </article>
+          <article class="quote reveal">
+            <div class="stars" aria-label="5 stars">★★★★★</div>
+            <p>“Sofia’s boxing class is the only HIIT I have not quit. Pads, not burpee punishment. I dropped 18 pounds and can finally last a full round.”</p>
+            <footer><strong>Marcus Hale</strong> · Spark → Voltage · 9 months</footer>
+          </article>
+          <article class="quote reveal">
+            <div class="stars" aria-label="5 stars">★★★★★</div>
+            <p>“Post-op knee, terrified of squats. Elena rebuilt my hinge in six weeks. I train here because the cues are precise and the music is actually good.”</p>
+            <footer><strong>Dev Patel</strong> · Foundry member · 11 months</footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="join">
+      <div class="wrap contact-grid">
+        <div class="reveal">
+          <p class="kicker">Join the floor</p>
+          <h2>Walk in charged.</h2>
+          <p class="lede">Tell us your goal and the membership you are eyeing. Inquiries land in the VoltForge database instantly and a coach replies within one business day.</p>
+          <div class="contact-panel" style="margin-top:28px">
+            <p><strong>412 Harbor Steel, Red Hook, Brooklyn, NY 11231</strong></p>
+            <p class="lede">Front desk 05:15–21:30 · <a href="tel:+17185550198">(718) 555-0198</a><br><a href="mailto:join@voltforge.fit">join@voltforge.fit</a></p>
+            <p class="lede">Street parking on Harbor Steel after 6pm. Citi Bike dock two blocks north. Showers, lockers, and a recovery suite on 2.</p>
+          </div>
+        </div>
+        <form class="form contact-panel reveal" id="join-form" novalidate>
+          <div class="form-row">
+            <label>Name
+              <input name="name" type="text" autocomplete="name" required minlength="2" placeholder="Jordan Alvarez">
+              <span class="field-error" data-error-for="name"></span>
+            </label>
+            <label>Email
+              <input name="email" type="email" autocomplete="email" required placeholder="you@studio.com">
+              <span class="field-error" data-error-for="email"></span>
+            </label>
+          </div>
+          <div class="form-row">
+            <label>Phone
+              <input name="phone" type="tel" autocomplete="tel" required placeholder="(718) 555-0142">
+              <span class="field-error" data-error-for="phone"></span>
+            </label>
+            <label>Goal
+              <select name="goal" required>
+                <option value="">Select a goal</option>
+                <option value="strength">Build strength</option>
+                <option value="fat-loss">Lose fat, keep muscle</option>
+                <option value="athletic-performance">Athletic performance</option>
+                <option value="mobility">Mobility &amp; rebuild</option>
+                <option value="general-fitness">General fitness</option>
+              </select>
+              <span class="field-error" data-error-for="goal"></span>
+            </label>
+          </div>
+          <label>Membership interest
+            <select name="plan" required>
+              <option value="">Select a plan</option>
+              <option value="spark">Spark — $39</option>
+              <option value="voltage">Voltage — $79</option>
+              <option value="foundry">Foundry — $149</option>
+              <option value="undecided">Not sure yet — help me choose</option>
+            </select>
+            <span class="field-error" data-error-for="plan"></span>
+          </label>
+          <label>What should your first month look like?
+            <textarea name="message" required minlength="12" placeholder="Training history, injuries, schedule, and what a win in 30 days looks like."></textarea>
+            <span class="field-error" data-error-for="message"></span>
+          </label>
+          <button class="btn" type="submit">Request a walkthrough</button>
+          <p class="form-status" id="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <a class="brand" href="#top"><span class="brand-mark">VF</span> VoltForge Athletics</a>
+          <p class="lede">Coached strength, boxing, and performance in Red Hook. Forge power. Own the voltage.</p>
+        </div>
+        <div>
+          <h3>Visit</h3>
+          <p class="lede">412 Harbor Steel<br>Brooklyn, NY 11231<br>Mon–Sun 05:30–22:00</p>
+        </div>
+        <div>
+          <h3>Explore</h3>
+          <p><a href="#programs">Programs</a><br><a href="#schedule">Schedule</a><br><a href="#trainers">Trainers</a><br><a href="#membership">Membership</a></p>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <p><a href="mailto:join@voltforge.fit">join@voltforge.fit</a><br><a href="tel:+17185550198">(718) 555-0198</a><br><a href="#join">Walkthrough form</a></p>
+        </div>
+      </div>
+      <div class="legal">
+        <span>© 2026 VoltForge Athletics. All rights reserved.</span>
+        <span>Photos via Unsplash. Training advice is general — coaches individualize on the floor.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/hero-3d.js') }}"></script>
+</body>
+</html>
